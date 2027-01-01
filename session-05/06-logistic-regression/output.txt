@@ -1,0 +1,17 @@
+Accuracy: 95.83%
+Confusion matrix (rows: actual, columns: predicted, digits: [0 1 2 3 4 5 6 7 8 9]):
+[[35  0  1  0  0  0  0  0  0  0]
+ [ 0 32  0  1  0  0  0  0  3  0]
+ [ 0  0 35  0  0  0  0  0  0  0]
+ [ 0  0  0 37  0  0  0  0  0  0]
+ [ 0  0  0  0 36  0  0  0  0  0]
+ [ 0  0  0  1  0 36  0  0  0  0]
+ [ 0  0  0  0  0  0 35  0  1  0]
+ [ 0  0  0  0  1  0  0 35  0  0]
+ [ 0  4  0  0  0  1  0  0 30  0]
+ [ 0  0  0  0  1  0  0  0  1 34]]
+Two digits with the most incorrect predictions:
+  8: 5 mistakes
+  1: 4 mistakes
+Most frequent confusions (4 each):
+  Actual 8 predicted as 1

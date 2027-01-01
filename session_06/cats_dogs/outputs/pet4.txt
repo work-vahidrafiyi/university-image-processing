@@ -1,0 +1,20 @@
+Epoch 1/10
+50/50 - 16s - 322ms/step - accuracy: 0.5225 - loss: 0.7015 - val_accuracy: 0.6475 - val_loss: 0.6901
+Epoch 2/10
+50/50 - 26s - 517ms/step - accuracy: 0.5331 - loss: 0.6889 - val_accuracy: 0.4775 - val_loss: 0.6948
+Epoch 3/10
+50/50 - 47s - 948ms/step - accuracy: 0.5763 - loss: 0.6650 - val_accuracy: 0.6575 - val_loss: 0.5886
+Epoch 4/10
+50/50 - 64s - 1s/step - accuracy: 0.6406 - loss: 0.6406 - val_accuracy: 0.7325 - val_loss: 0.5368
+Epoch 5/10
+50/50 - 65s - 1s/step - accuracy: 0.6919 - loss: 0.6040 - val_accuracy: 0.7525 - val_loss: 0.5164
+Epoch 6/10
+50/50 - 37s - 734ms/step - accuracy: 0.7194 - loss: 0.5582 - val_accuracy: 0.6925 - val_loss: 0.5120
+Epoch 7/10
+50/50 - 28s - 555ms/step - accuracy: 0.7300 - loss: 0.5414 - val_accuracy: 0.7400 - val_loss: 0.4887
+Epoch 8/10
+50/50 - 23s - 469ms/step - accuracy: 0.7563 - loss: 0.5207 - val_accuracy: 0.7700 - val_loss: 0.4862
+Epoch 9/10
+50/50 - 22s - 440ms/step - accuracy: 0.7750 - loss: 0.4935 - val_accuracy: 0.7400 - val_loss: 0.4899
+Epoch 10/10
+50/50 - 20s - 399ms/step - accuracy: 0.7719 - loss: 0.4877 - val_accuracy: 0.7625 - val_loss: 0.4758

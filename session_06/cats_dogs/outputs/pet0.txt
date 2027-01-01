@@ -1,0 +1,4 @@
+train cats 1000
+train dogs 1000
+validation cats 500
+validation dogs 500

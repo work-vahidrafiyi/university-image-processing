@@ -1,0 +1,4 @@
+Best epoch: 10
+Validation accuracy: 76.25%
+Test accuracy: 74.60%
+Test loss: 0.5242

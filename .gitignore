@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+object-counting/output/*.png
+.ipynb_checkpoints/
+cache/
+cats_and_dogs_filtered/
+/session-05/session-05-submission.zip
+/session-05/slides.pdf

@@ -1,0 +1,5 @@
+Training images: 1436, test images: 360
+Actual label of the reserved image: 8
+Logistic Regression: accuracy 95.56%, reserved image predicted as 8
+Linear SVM: accuracy 97.78%, reserved image predicted as 8
+Saved figure: /home/vahid/projects/university-image-processing/session-05/08-digits-mini-project/digit_classification.png

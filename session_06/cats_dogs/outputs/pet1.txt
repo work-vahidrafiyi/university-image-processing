@@ -1,0 +1,5 @@
+Found 2000 files belonging to 2 classes.
+Using 1600 files for training.
+Using 400 files for validation.
+Found 1000 files belonging to 2 classes.
+Train / Validation / Test: [1600, 400, 1000]

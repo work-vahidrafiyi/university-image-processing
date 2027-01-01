@@ -1,0 +1,6 @@
+cat.2000.jpg Cat P(Dog) = 26.9%
+cat.2001.jpg Cat P(Dog) = 22.6%
+cat.2002.jpg Dog P(Dog) = 54.7%
+dog.2000.jpg Dog P(Dog) = 99.8%
+dog.2001.jpg Dog P(Dog) = 75.1%
+dog.2002.jpg Dog P(Dog) = 78.0%
